@@ -1,0 +1,11 @@
+[project]
+name = "swe-bench-rate-limit-analysis"
+version = "0.1.0"
+description = "Analyze SWE-bench Pro trajectories for Anthropic API rate limit errors"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+analyze = "swe_bench_rate_limit_analysis.analyze:main"
+report = "swe_bench_rate_limit_analysis.report:main"
